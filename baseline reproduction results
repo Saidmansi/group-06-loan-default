@@ -8,3 +8,13 @@
 | 5 | 86.80% |
 
  Average Accuracy =87.31%
+
+Changes needed to make the notebook run
+
+Record the exact file path changes made to the notebook, if any.
+
+No other changes should be made to the original notebook.
+
+Why the five numbers differ
+
+The accuracy values differ slightly between runs because the model training process may involve randomness, such as random train-test splitting or model initialization.
