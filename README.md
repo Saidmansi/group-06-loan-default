@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | ... | ... | ... |
 | ... | ... | ... |
-| ... | ... | ... |
+| AbdallahZarour |abdallahnajatee-cmd |Data Engineer |
 
 ## Project
 
