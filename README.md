@@ -5,7 +5,7 @@
 ## Team
 
 | Name | GitHub username | Role in the project |
-| --- | --- | --- |
+| Said Mansi | Saidmansi | Leader |
 | ... | ... | ... |
 | ... | ... | ... |
 | ... | ... | ... |
