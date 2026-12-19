@@ -1,3 +1,4 @@
+# Project ignore rules for Phase 1
 # Virtual environments
 .venv/
 venv/
