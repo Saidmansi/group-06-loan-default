@@ -5,7 +5,7 @@
 ## Team
 
 | Name | GitHub username | Role in the project |
-| Abdallah Ayyad | Abdallahayyad | Data Analysis | 
+| Abdallah Ayyad | Abdallahayyad | Data Analysis| 
 | Said Mansi | Saidmansi | Leader |
 | Abdallah Abu Zarour| Abdallahzarour | Data Analysis |
 | ... | ... | ... |
