@@ -5,7 +5,7 @@
 ## Team
 
 | Name | GitHub username | Role in the project |
-| --- | --- | --- |
+| Abdallah Ayyad | your-github-username | Data Analysis | 
 | ... | ... | ... |
 | ... | ... | ... |
 | ... | ... | ... |
