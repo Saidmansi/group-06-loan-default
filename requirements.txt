@@ -1,0 +1,6 @@
+# Direct dependencies only. Add the libraries your own code imports.
+pandas
+numpy
+scikit-learn
+pandera>=0.24
+tomli; python_version < "3.11"

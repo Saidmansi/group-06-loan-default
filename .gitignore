@@ -24,3 +24,13 @@ Thumbs.db
 # Secrets: never commit these
 .env
 *.pem
+
+# Phase 2
+logs/
+models/
+*.pkl
+*.joblib
+.coverage
+htmlcov/
+.pytest_cache/
+__pycache__/
