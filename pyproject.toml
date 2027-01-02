@@ -1,0 +1,16 @@
+[project]
+name = "group-06-loan-default"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Said Mansi",email = "2310113@std.aum.edu.jo"}
+]
+readme = "README.md"
+requires-python = "C:\\Users\\arwa\\AppData\\Local\\programs\\python\\python312\\python.exe"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
