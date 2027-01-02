@@ -1,18 +1,17 @@
-# All settings of the project live here. No number, column name or path
-# that you may want to change should be typed inside the code.
+
+# Project settings
 
 [data]
-path = "data/raw/<your-dataset>.csv"    # replace with your dataset file; use / and not \, also on Windows
-target = "<target-column>"              # replace with the column you predict
+path = "data/raw/06_credit_default.csv"
+target = "default"
 
 [split]
-test_size = 0.2
-# seed = 42    # if your notebook sets no seed, keep this line commented out until Step 4;
-               # remove the first # when you fix the seed finding (Step 4)
+test_size = 0.3
+# seed = 42
 
 [model]
-n_estimators = 200                      # replace with the settings of your model
-# add the other settings of your model here
+n_estimators = 300
+max_depth = 15
 
 [logging]
 level = "INFO"
